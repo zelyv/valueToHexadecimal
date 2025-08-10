@@ -1,0 +1,16 @@
+; dlltool --base-file C:\DOCUME~1\zelyv\LOCALS~1\Temp/cca01360.base --output-exp converter.exp --dllname converter.dll --output-def libconverter.def --no-export-all-symbols --add-stdcall-alias --exclude-symbol=DllMainCRTStartup@12 --def C:\DOCUME~1\zelyv\LOCALS~1\Temp/cca01360.def --output-lib libconverter.a
+EXPORTS
+;	DllClass::DllClass()
+	_ZN8DllClassC1Ev @ 1
+;	DllClass::DllClass()
+	_ZN8DllClassC2Ev @ 2
+;	DllClass::~DllClass()
+	_ZN8DllClassD0Ev @ 3
+;	DllClass::~DllClass()
+	_ZN8DllClassD1Ev @ 4
+;	DllClass::~DllClass()
+	_ZN8DllClassD2Ev @ 5
+;	vtable for DllClass
+	_ZTV8DllClass @ 6 DATA
+;	convertToHex(long long)
+	_Z12convertToHexx @ 7
